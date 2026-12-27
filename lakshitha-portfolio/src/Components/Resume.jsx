@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 
 function Resume() {
-  const resumeUrl = "/resume/Lakshitha-Resume.pdf";
+  const resumeUrl = `${import.meta.env.BASE_URL}resume/Lakshitha-Resume.pdf`;
 
   const keyPoints = [
     "BE – Computer Science & Engineering (Data Science) • CGPA: 9.83",

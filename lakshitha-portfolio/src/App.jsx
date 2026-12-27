@@ -244,7 +244,7 @@ function App() {
 
                 <div className="profile-photo-container">
                   <img
-                    src="/images/profile.jpg"
+                    src={`${import.meta.env.BASE_URL}images/profile.jpg`}
                     alt="Lakshitha C. - Data Science Student"
                     className="profile-photo"
                   />
